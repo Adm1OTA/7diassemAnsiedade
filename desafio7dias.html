@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programa Desafio 7 Dias - Vivendo Sem Ansiedade | Cleuza Zanatta</title>
+<meta name="description" content="Descubra como milhares de mulheres estão vivendo livres da ansiedade em apenas 7 dias com a Técnica EFT. Programa online ao vivo com Cleuza Zanatta.">
+<meta name="keywords" content="programa ansiedade mulheres, EFT Brasil, Cleuza Zanatta, libertação emocional, curso online ansiedade">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rose: #e8a0b4;
+    --rose-deep: #c4607e;
+    --rose-light: #f7d6e0;
+    --lilac: #b89bc8;
+    --lilac-light: #e8daf0;
+    --lilac-deep: #7b5ea7;
+    --cream: #fdf8f5;
+    --white: #ffffff;
+    --text-dark: #2d2330;
+    --text-mid: #5a4a5e;
+    --text-soft: #8a7090;
+    --gold: #c9a84c;
+    --gold-light: #f5e6c0;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--cream);
+    color: var(--text-dark);
+    overflow-x: hidden;
+  }
+
+  /* FLOATING CTA */
+  .floating-cta {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 999;
+    animation: floatUp 0.5s ease 2s both;
+  }
+
+  @keyframes floatUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .floating-cta a {
+    display: block;
+    background: linear-gradient(135deg, var(--rose-deep), var(--lilac-deep));
+    color: white;
+    padding: 14px 22px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-decoration: none;
+    box-shadow: 0 8px 30px rgba(196,96,126,0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-align: center;
+  }
+
+  .floating-cta a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px rgba(196,96,126,0.5);
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #f9eef4 0%, #ede5f5 50%, #fce8ef 100%);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -200px;
+    right: -200px;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(184,155,200,0.3), transparent 70%);
+    animation: pulse 6s ease-in-out infinite;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -150px;
+    left: -150px;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(232,160,180,0.25), transparent 70%);
+    animation: pulse 8s ease-in-out infinite reverse;
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 0.7; }
+    50% { transform: scale(1.1); opacity: 1; }
+  }
+
+  .hero-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 80px 24px 60px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    animation: fadeInUp 1s ease both;
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .badge {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--rose-deep), var(--lilac-deep));
+    color: white;
+    padding: 8px 24px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+    box-shadow: 0 4px 20px rgba(196,96,126,0.3);
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    line-height: 1.2;
+    color: var(--text-dark);
+    margin-bottom: 24px;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--rose-deep);
+  }
+
+  .hero-sub {
+    font-size: 1.15rem;
+    color: var(--text-mid);
+    line-height: 1.7;
+    max-width: 640px;
+    margin: 0 auto 40px;
+  }
+
+  .hero-date {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    border: 1px solid var(--rose-light);
+    border-radius: 12px;
+    padding: 14px 24px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-mid);
+    margin-bottom: 40px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  }
+
+  .hero-date span { font-size: 1.4rem; }
+
+  /* COUNTDOWN */
+  .countdown-section {
+    background: linear-gradient(135deg, var(--rose-deep), var(--lilac-deep));
+    padding: 28px 24px;
+    text-align: center;
+    color: white;
+  }
+
+  .countdown-section p {
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    opacity: 0.85;
+    margin-bottom: 16px;
+    font-weight: 600;
+  }
+
+  .countdown {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .countdown-unit {
+    text-align: center;
+    background: rgba(255,255,255,0.15);
+    border-radius: 12px;
+    padding: 12px 20px;
+    min-width: 72px;
+  }
+
+  .countdown-unit .num {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .countdown-unit .label {
+    font-size: 0.65rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    opacity: 0.8;
+    margin-top: 4px;
+  }
+
+  /* SECTION GENERAL */
+  section { padding: 80px 24px; }
+
+  .container { max-width: 860px; margin: 0 auto; }
+
+  .section-label {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--rose-deep);
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.7rem, 4vw, 2.5rem);
+    line-height: 1.25;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+  }
+
+  /* PROBLEM SECTION */
+  .problem {
+    background: white;
+  }
+
+  .problem-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+  }
+
+  .problem-card {
+    background: var(--cream);
+    border-left: 4px solid var(--rose);
+    border-radius: 12px;
+    padding: 24px;
+    transition: transform 0.2s;
+  }
+
+  .problem-card:hover { transform: translateY(-4px); }
+
+  .problem-card .icon { font-size: 1.8rem; margin-bottom: 12px; }
+
+  .problem-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+  }
+
+  .problem-card p {
+    font-size: 0.9rem;
+    color: var(--text-soft);
+    line-height: 1.6;
+  }
+
+  .problem-quote {
+    background: linear-gradient(135deg, var(--rose-light), var(--lilac-light));
+    border-radius: 16px;
+    padding: 32px;
+    margin-top: 40px;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    color: var(--text-dark);
+    line-height: 1.6;
+  }
+
+  /* SOLUTION */
+  .solution {
+    background: linear-gradient(160deg, #fdf8f5, #f5eefc);
+  }
+
+  .solution-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-top: 40px;
+  }
+
+  @media (max-width: 640px) {
+    .solution-body { grid-template-columns: 1fr; }
+  }
+
+  .solution-text p {
+    color: var(--text-mid);
+    line-height: 1.8;
+    margin-bottom: 16px;
+    font-size: 1rem;
+  }
+
+  .solution-pills {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .pill {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: white;
+    border-radius: 14px;
+    padding: 18px 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    border: 1px solid var(--lilac-light);
+  }
+
+  .pill-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--rose-light), var(--lilac-light));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+  }
+
+  .pill h4 {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+  }
+
+  .pill p {
+    font-size: 0.82rem;
+    color: var(--text-soft);
+    line-height: 1.5;
+  }
+
+  /* MENTOR */
+  .mentor {
+    background: white;
+  }
+
+  .mentor-card {
+    background: linear-gradient(135deg, var(--rose-light), var(--lilac-light));
+    border-radius: 24px;
+    padding: 48px 40px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-top: 40px;
+  }
+
+  @media (max-width: 640px) {
+    .mentor-card { grid-template-columns: 1fr; text-align: center; }
+    .mentor-avatar { margin: 0 auto; }
+  }
+
+  .mentor-avatar {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--rose-deep), var(--lilac-deep));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+    box-shadow: 0 8px 30px rgba(196,96,126,0.3);
+    flex-shrink: 0;
+  }
+
+  .mentor-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+  }
+
+  .mentor-info .title {
+    font-size: 0.85rem;
+    color: var(--rose-deep);
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .mentor-info p {
+    color: var(--text-mid);
+    line-height: 1.7;
+    font-size: 0.95rem;
+  }
+
+  /* BENEFITS */
+  .benefits {
+    background: linear-gradient(160deg, #fdf8f5, #f0eaf8);
+  }
+
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+  }
+
+  .benefit-item {
+    background: white;
+    border-radius: 16px;
+    padding: 28px 24px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    border-top: 3px solid transparent;
+    border-image: linear-gradient(135deg, var(--rose-deep), var(--lilac-deep)) 1;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .benefit-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.1);
+  }
+
+  .benefit-num {
+    width: 44px;
+    height: 44px;
+    background: linear-gradient(135deg, var(--rose-deep), var(--lilac-deep));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin: 0 auto 16px;
+  }
+
+  .benefit-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: var(--text-dark);
+    margin-bottom: 10px;
+  }
+
+  .benefit-item p {
+    font-size: 0.85rem;
+    color: var(--text-soft);
+    line-height: 1.6;
+  }
+
+  /* TESTIMONIALS */
+  .testimonials {
+    background: white;
+  }
+
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 40px 0;
+  }
+
+  @media (max-width: 500px) {
+    .stats-row { grid-template-columns: 1fr; }
+  }
+
+  .stat-box {
+    text-align: center;
+    background: linear-gradient(135deg, var(--rose-light), var(--lilac-light));
+    border-radius: 16px;
+    padding: 28px 16px;
+  }
+
+  .stat-box .num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: var(--rose-deep);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .stat-box p {
+    font-size: 0.85rem;
+    color: var(--text-mid);
+    line-height: 1.4;
+  }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+  }
+
+  .testimonial-card {
+    background: var(--cream);
+    border-radius: 16px;
+    padding: 28px 24px;
+    position: relative;
+  }
+
+  .testimonial-card::before {
+    content: '"';
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+    color: var(--rose-light);
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    line-height: 1;
+  }
+
+  .testimonial-card p {
+    font-size: 0.9rem;
+    color: var(--text-mid);
+    line-height: 1.7;
+    font-style: italic;
+    padding-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .author-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--rose-deep), var(--lilac-deep));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+
+  .author-info strong {
+    display: block;
+    font-size: 0.88rem;
+    color: var(--text-dark);
+  }
+
+  .author-info span {
+    font-size: 0.78rem;
+    color: var(--text-soft);
+  }
+
+  .stars { color: #f5c842; font-size: 0.9rem; margin-bottom: 2px; }
+
+  /* SCARCITY */
+  .scarcity {
+    background: linear-gradient(135deg, var(--rose-deep), var(--lilac-deep));
+    color: white;
+    text-align: center;
+  }
+
+  .scarcity .section-label { color: rgba(255,255,255,0.7); }
+  .scarcity .section-title { color: white; }
+
+  .vagas-bar {
+    background: rgba(255,255,255,0.15);
+    border-radius: 50px;
+    height: 12px;
+    max-width: 400px;
+    margin: 24px auto 8px;
+    overflow: hidden;
+  }
+
+  .vagas-fill {
+    height: 100%;
+    width: 67%;
+    background: white;
+    border-radius: 50px;
+    animation: fillBar 2s ease both;
+  }
+
+  @keyframes fillBar {
+    from { width: 0; }
+    to { width: 67%; }
+  }
+
+  .vagas-text {
+    font-size: 0.85rem;
+    opacity: 0.8;
+    margin-bottom: 32px;
+  }
+
+  /* PRICING */
+  .pricing {
+    background: white;
+    text-align: center;
+  }
+
+  .price-card {
+    max-width: 480px;
+    margin: 40px auto 0;
+    background: linear-gradient(160deg, #fdf8f5, #f5eefc);
+    border: 2px solid var(--rose-light);
+    border-radius: 24px;
+    padding: 48px 40px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+  }
+
+  .price-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(135deg, var(--rose-deep), var(--lilac-deep));
+  }
+
+  .best-offer {
+    display: inline-block;
+    background: var(--gold);
+    color: white;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 6px 18px;
+    border-radius: 50px;
+    margin-bottom: 24px;
+  }
+
+  .price-original {
+    font-size: 1rem;
+    color: var(--text-soft);
+    text-decoration: line-through;
+    margin-bottom: 4px;
+  }
+
+  .price-promo {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--rose-deep);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .price-promo sup {
+    font-size: 1.2rem;
+    vertical-align: super;
+    font-family: 'Nunito', sans-serif;
+  }
+
+  .price-desc {
+    font-size: 0.85rem;
+    color: var(--text-soft);
+    margin-bottom: 32px;
+  }
+
+  .price-features {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 32px;
+  }
+
+  .price-features li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--rose-light);
+    font-size: 0.9rem;
+    color: var(--text-mid);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .price-features li::before {
+    content: '✓';
+    color: var(--rose-deep);
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .bonus-box {
+    background: var(--gold-light);
+    border: 1px solid var(--gold);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 28px;
+    text-align: left;
+  }
+
+  .bonus-box strong {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--gold);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .bonus-box p {
+    font-size: 0.88rem;
+    color: var(--text-mid);
+  }
+
+  /* CTA BUTTON */
+  .cta-btn {
+    display: block;
+    background: linear-gradient(135deg, var(--rose-deep), var(--lilac-deep));
+    color: white;
+    text-decoration: none;
+    padding: 20px 32px;
+    border-radius: 14px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.3;
+    box-shadow: 0 8px 30px rgba(196,96,126,0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+  }
+
+  .cta-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 40px rgba(196,96,126,0.5);
+  }
+
+  .cta-btn small {
+    display: block;
+    font-size: 0.75rem;
+    opacity: 0.85;
+    font-weight: 400;
+    margin-top: 4px;
+  }
+
+  /* GUARANTEE */
+  .guarantee {
+    background: var(--cream);
+  }
+
+  .guarantee-box {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.07);
+    margin-top: 40px;
+  }
+
+  @media (max-width: 640px) {
+    .guarantee-box { flex-direction: column; text-align: center; }
+  }
+
+  .guarantee-icon {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold-light), #f0d98a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    flex-shrink: 0;
+    box-shadow: 0 4px 20px rgba(201,168,76,0.3);
+  }
+
+  .guarantee-text h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--text-dark);
+    margin-bottom: 12px;
+  }
+
+  .guarantee-text p {
+    font-size: 0.95rem;
+    color: var(--text-mid);
+    line-height: 1.7;
+  }
+
+  /* FINAL CTA SECTION */
+  .final-cta {
+    background: linear-gradient(160deg, #fdf8f5, #f0eaf8);
+    text-align: center;
+  }
+
+  .final-cta .section-title { margin-bottom: 12px; }
+
+  .final-cta .subtitle {
+    font-size: 1rem;
+    color: var(--text-mid);
+    margin-bottom: 40px;
+    max-width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.7;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--text-dark);
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    padding: 32px 24px;
+    font-size: 0.8rem;
+    line-height: 1.7;
+  }
+
+  footer strong { color: rgba(255,255,255,0.8); }
+
+  /* ANIMATIONS ON SCROLL */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- FLOATING CTA -->
+<div class="floating-cta">
+  <a href="#inscricao">🌸 Quero me inscrever</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="badge">🌸 Exclusivo para Mulheres · Evento Online e ao Vivo</div>
+    <h1>Descubra Como Milhares de Mulheres Estão <em>Vivendo Livres da Ansiedade</em> em Apenas 7 Dias</h1>
+    <p class="hero-sub">Com a Técnica Revolucionária do EFT, guiada pela mentora Cleuza Zanatta — sem medicamentos, sem julgamentos, com transformação real.</p>
+    <div class="hero-date">
+      <span>📅</span> Início: <strong>18 de maio</strong> &nbsp;·&nbsp; <span>💻</span> 100% Online e ao Vivo
+    </div>
+    <a href="#inscricao" class="cta-btn" style="max-width:500px;margin:0 auto;">
+      Quero Viver Sem Ansiedade — Garantir Minha Vaga
+      <small>Apenas 30 vagas com 50% de desconto · R$ 79,90</small>
+    </a>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<div class="countdown-section">
+  <p>⏳ Oferta especial encerra em:</p>
+  <div class="countdown">
+    <div class="countdown-unit"><span class="num" id="days">00</span><span class="label">Dias</span></div>
+    <div class="countdown-unit"><span class="num" id="hours">00</span><span class="label">Horas</span></div>
+    <div class="countdown-unit"><span class="num" id="mins">00</span><span class="label">Minutos</span></div>
+    <div class="countdown-unit"><span class="num" id="secs">00</span><span class="label">Segundos</span></div>
+  </div>
+</div>
+
+<!-- PROBLEM -->
+<section class="problem">
+  <div class="container reveal">
+    <div class="section-label">Você se reconhece nisso?</div>
+    <h2 class="section-title">A Ansiedade Está Roubando os Melhores Momentos da Sua Vida</h2>
+    <p style="color:var(--text-mid);line-height:1.8;font-size:1rem;max-width:640px;">Você acorda já cansada, com aquela sensação de aperto no peito. O dia ainda nem começou e a sua mente já está correndo com mil pensamentos. Isso tem nome — e não é fraqueza.</p>
+    <div class="problem-grid">
+      <div class="problem-card">
+        <div class="icon">😰</div>
+        <h3>Coração acelerado sem motivo</h3>
+        <p>Aquela sensação de perigo constante, mesmo quando tudo está bem ao redor.</p>
+      </div>
+      <div class="problem-card">
+        <div class="icon">😴</div>
+        <h3>Noites sem dormir</h3>
+        <p>A mente não para. Você se vira na cama revivendo situações e se preocupando com o futuro.</p>
+      </div>
+      <div class="problem-card">
+        <div class="icon">😟</div>
+        <h3>Travada nas decisões</h3>
+        <p>O medo de errar é tão grande que você acaba não agindo — e se culpa por isso.</p>
+      </div>
+      <div class="problem-card">
+        <div class="icon">💔</div>
+        <h3>Irritada com quem você ama</h3>
+        <p>A tensão interna vira impaciência, afastando as pessoas que mais importam.</p>
+      </div>
+      <div class="problem-card">
+        <div class="icon">🚫</div>
+        <h3>Evitando situações sociais</h3>
+        <p>Encontros, reuniões, compromissos — tudo parece pesado demais para enfrentar.</p>
+      </div>
+      <div class="problem-card">
+        <div class="icon">🌀</div>
+        <h3>Sensação de perder o controle</h3>
+        <p>Como se você fosse explodir a qualquer momento — e não há nada que consiga te acalmar.</p>
+      </div>
+    </div>
+    <div class="problem-quote">
+      "Se você chegou até aqui, saiba: você não está sozinha. Milhões de mulheres brasileiras vivem exatamente isso todos os dias. E existe uma saída."
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="solution">
+  <div class="container reveal">
+    <div class="section-label">A solução que você estava esperando</div>
+    <h2 class="section-title">Apresentando o Programa Desafio 7 Dias — Vivendo Sem Ansiedade</h2>
+    <div class="solution-body">
+      <div class="solution-text">
+        <p>Em apenas 7 dias ao vivo, você vai aprender e aplicar a <strong>Técnica EFT (Emotional Freedom Techniques)</strong> — uma metodologia validada cientificamente que combina acupressão com psicologia cognitiva para liberar bloqueios emocionais de forma rápida e duradoura.</p>
+        <p>Sem precisar de anos de terapia. Sem depender de remédios. Sem precisar sair de casa. Tudo no seu próprio ritmo, em um ambiente acolhedor criado especialmente para mulheres.</p>
+        <p>Você vai aprender a usar essa técnica <strong>para o resto da vida</strong>. Uma ferramenta que ficará com você para sempre.</p>
+      </div>
+      <div class="solution-pills">
+        <div class="pill">
+          <div class="pill-icon">⚡</div>
+          <div>
+            <h4>Transformação em 7 Dias</h4>
+            <p>Resultados perceptíveis desde as primeiras sessões, com práticas diárias guiadas.</p>
+          </div>
+        </div>
+        <div class="pill">
+          <div class="pill-icon">🧬</div>
+          <div>
+            <h4>Metodologia Comprovada do EFT</h4>
+            <p>Técnica reconhecida internacionalmente com respaldo científico e clínico.</p>
+          </div>
+        </div>
+        <div class="pill">
+          <div class="pill-icon">👩‍🏫</div>
+          <div>
+            <h4>Mentora Especializada</h4>
+            <p>Cleuza Zanatta conduz você com cuidado, experiência e profundidade.</p>
+          </div>
+        </div>
+        <div class="pill">
+          <div class="pill-icon">🌸</div>
+          <div>
+            <h4>Ambiente 100% Feminino</h4>
+            <p>Seguro, acolhedor e sem julgamentos — para você ser quem é de verdade.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENTOR -->
+<section class="mentor">
+  <div class="container reveal">
+    <div class="section-label">Quem vai te guiar</div>
+    <h2 class="section-title">Conheça Cleuza Zanatta</h2>
+    <div class="mentor-card">
+      <div class="mentor-avatar">🌸</div>
+      <div class="mentor-info">
+        <h3>Cleuza Zanatta</h3>
+        <div class="title">Especialista em EFT · Terapeuta Emocional</div>
+        <p>Cleuza tem dedicado sua vida a ajudar mulheres a se libertarem da ansiedade e reconectarem com sua força interior. Com anos de experiência em Técnica de Libertação Emocional, ela desenvolveu uma abordagem única que combina sensibilidade, rigor técnico e profundo acolhimento feminino.</p>
+        <p style="margin-top:12px;">Já acompanhou centenas de mulheres em jornadas de transformação — e agora chegou a sua vez.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits">
+  <div class="container reveal">
+    <div class="section-label">O que você vai conquistar</div>
+    <h2 class="section-title">7 Transformações que Vão Mudar sua Vida</h2>
+    <div class="benefits-grid">
+      <div class="benefit-item">
+        <div class="benefit-num">1</div>
+        <h3>Paz Interior Real</h3>
+        <p>Aprenda a silenciar o barulho mental e viver com mais leveza e equilíbrio emocional.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-num">2</div>
+        <h3>Sono Restaurador</h3>
+        <p>Durma profundamente sem o peso dos pensamentos noturnos que roubam seu descanso.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-num">3</div>
+        <h3>Autoconfiança Renovada</h3>
+        <p>Tome decisões com clareza e segurança, sem o medo paralisante que te travava antes.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-num">4</div>
+        <h3>Relacionamentos Mais Saudáveis</h3>
+        <p>Volte a se conectar com quem você ama sem a irritação e o afastamento causados pela ansiedade.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-num">5</div>
+        <h3>Técnica Para a Vida Toda</h3>
+        <p>Domine o EFT e tenha uma ferramenta poderosa disponível sempre que precisar.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-num">6</div>
+        <h3>Corpo Mais Relaxado</h3>
+        <p>Reduza a tensão física — dores de cabeça, aperto no peito, cansaço — que a ansiedade provoca.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-num">7</div>
+        <h3>Empoderamento Feminino</h3>
+        <p>Reconecte com sua força e beleza interior, em um espaço criado especialmente para você.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-num">8</div>
+        <h3>Comunidade de Apoio</h3>
+        <p>Faça parte de um grupo de mulheres que se entendem e se apoiam mutuamente na jornada.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="container reveal">
+    <div class="section-label">Resultados reais</div>
+    <h2 class="section-title">O que Dizem as Mulheres que Já Transformaram suas Vidas</h2>
+    <div class="stats-row">
+      <div class="stat-box">
+        <div class="num">93%</div>
+        <p>das participantes relataram melhora significativa já na primeira semana</p>
+      </div>
+      <div class="stat-box">
+        <div class="num">+500</div>
+        <p>mulheres já tiveram suas vidas transformadas pela metodologia EFT</p>
+      </div>
+      <div class="stat-box">
+        <div class="num">4.9★</div>
+        <p>avaliação média das participantes dos programas anteriores</p>
+      </div>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <p>Eu não acreditava que 7 dias poderiam mudar tanto. Cheguei ao programa sem conseguir dormir direito fazia meses. Na quarta noite, dormi 8 horas seguidas pela primeira vez em anos.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">M</div>
+          <div class="author-info">
+            <div class="stars">★★★★★</div>
+            <strong>Mariana S.</strong>
+            <span>São Paulo, SP</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <p>A Cleuza tem um dom especial de acolher a gente sem julgamento. Aprendi o EFT e hoje, sempre que a ansiedade bate, eu sei exatamente o que fazer. Me sinto no controle da minha vida.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">A</div>
+          <div class="author-info">
+            <div class="stars">★★★★★</div>
+            <strong>Ana Paula R.</strong>
+            <span>Curitiba, PR</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <p>Fiz terapia por anos e o EFT trouxe em 7 dias o que eu não conseguia em meses de sessões. Não é milagre — é técnica. E a Cleuza explica tudo de um jeito que qualquer uma consegue aplicar.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">C</div>
+          <div class="author-info">
+            <div class="stars">★★★★★</div>
+            <strong>Camila T.</strong>
+            <span>Belo Horizonte, MG</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCARCITY -->
+<section class="scarcity" id="vagas">
+  <div class="container reveal">
+    <div class="section-label">Atenção — Vagas Limitadas</div>
+    <h2 class="section-title">Apenas 30 Vagas com 50% de Desconto</h2>
+    <p style="opacity:0.85;font-size:1rem;margin-bottom:24px;line-height:1.7;">Para garantir a qualidade e o acolhimento que cada mulher merece, o número de participantes é limitado. Das 30 vagas promocionais, mais da metade já foram reservadas.</p>
+    <div class="vagas-bar"><div class="vagas-fill"></div></div>
+    <p class="vagas-text">🔴 20 de 30 vagas já reservadas</p>
+    <a href="#inscricao" class="cta-btn" style="max-width:480px;margin:0 auto;display:block;">
+      Quero Viver Sem Ansiedade — Garantir Minha Vaga
+      <small>Clique agora antes que as vagas acabem</small>
+    </a>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="inscricao">
+  <div class="container reveal">
+    <div class="section-label">Investimento</div>
+    <h2 class="section-title">Comece sua Transformação Hoje</h2>
+    <div class="price-card">
+      <div class="best-offer">🌟 Melhor Oferta</div>
+      <div class="price-original">De R$ 159,90</div>
+      <div class="price-promo"><sup>R$</sup>79,90</div>
+      <div class="price-desc">Pagamento único · Acesso imediato após confirmação</div>
+      <ul class="price-features">
+        <li>7 encontros ao vivo com Cleuza Zanatta</li>
+        <li>Técnica EFT completa — do básico ao avançado</li>
+        <li>Material de apoio exclusivo</li>
+        <li>Grupo de acolhimento com outras participantes</li>
+        <li>Gravações disponíveis por 30 dias</li>
+        <li>Certificado de participação</li>
+      </ul>
+      <div class="bonus-box">
+        <strong>🎁 Bônus especial — apenas primeiras 30 inscritas</strong>
+        <p>Sessão extra de EFT focada em relacionamentos e autoestima (valor: R$ 49,90)</p>
+      </div>
+      <a href="#" class="cta-btn">
+        Quero Viver Sem Ansiedade — Garantir Minha Vaga
+        <small>Início: 18 de maio · 100% Online e ao Vivo</small>
+      </a>
+      <p style="margin-top:16px;font-size:0.8rem;color:var(--text-soft);">🔒 Pagamento 100% seguro · Pix, cartão ou boleto</p>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section class="guarantee">
+  <div class="container reveal">
+    <div class="section-label">Sem risco para você</div>
+    <h2 class="section-title">Garantia Total de Satisfação</h2>
+    <div class="guarantee-box">
+      <div class="guarantee-icon">🛡️</div>
+      <div class="guarantee-text">
+        <h3>Garantia de 7 Dias</h3>
+        <p>Participe do programa com total tranquilidade. Se dentro dos primeiros 7 dias você sentir que o programa não é para você, basta nos contatar e devolvemos 100% do seu investimento — sem perguntas, sem burocracia. A única coisa que você vai perder é a ansiedade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="container reveal">
+    <div class="section-label">Está pronta para mudar?</div>
+    <h2 class="section-title">Sua Nova Vida Começa em 18 de Maio</h2>
+    <p class="subtitle">Você já esperou tempo suficiente. Você merece viver leve, dormir em paz e sorrir sem culpa. Dê a si mesma essa chance.</p>
+    <a href="#inscricao" class="cta-btn" style="max-width:480px;margin:0 auto;display:block;">
+      Quero Viver Sem Ansiedade — Garantir Minha Vaga
+      <small>R$ 79,90 · Apenas 30 vagas com desconto</small>
+    </a>
+    <p style="margin-top:20px;font-size:0.82rem;color:var(--text-soft);">🌸 Exclusivo para mulheres · 🔒 Pagamento seguro · 🛡️ Garantia de 7 dias</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p><strong>Programa Desafio 7 Dias — Vivendo Sem Ansiedade</strong></p>
+  <p>Mentora: Cleuza Zanatta · EFT Brasil · Libertação Emocional</p>
+  <p style="margin-top:12px;">© 2025 Cleuza Zanatta · Todos os direitos reservados</p>
+  <p style="margin-top:8px;">programa ansiedade mulheres · EFT Brasil · Cleuza Zanatta · libertação emocional · curso online ansiedade</p>
+</footer>
+
+<script>
+  // COUNTDOWN to May 18, 2025
+  function updateCountdown() {
+    const target = new Date('2025-05-18T00:00:00');
+    const now = new Date();
+    const diff = target - now;
+
+    if (diff <= 0) {
+      document.getElementById('days').textContent = '00';
+      document.getElementById('hours').textContent = '00';
+      document.getElementById('mins').textContent = '00';
+      document.getElementById('secs').textContent = '00';
+      return;
+    }
+
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor((diff % 86400000) / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+
+    document.getElementById('days').textContent = String(d).padStart(2, '0');
+    document.getElementById('hours').textContent = String(h).padStart(2, '0');
+    document.getElementById('mins').textContent = String(m).padStart(2, '0');
+    document.getElementById('secs').textContent = String(s).padStart(2, '0');
+  }
+
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+
+  // SCROLL REVEAL
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  reveals.forEach(r => observer.observe(r));
+</script>
+</body>
+</html>
